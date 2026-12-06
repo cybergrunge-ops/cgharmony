@@ -1,0 +1,61 @@
+{
+  "feature": {
+    "type": "minecraft:template",
+    "templates": [
+      {
+        "weight": 2,
+        "data": {
+          "id": "minecraft:birch_patch_1"
+        }
+      },
+      {
+        "weight": 2,
+        "data": {
+          "id": "minecraft:birch_patch_2"
+        }
+      },
+      {
+        "weight": 8,
+        "data": {
+          "id": "minecraft:empty"
+        }
+      }
+    ],
+    "processors": {
+      "processors": [
+      {
+          "processor_type": "minecraft:block_ignore",
+          "blocks": [
+            "minecraft:air"
+          ]
+        }
+        ]
+    }
+  },
+  "placement": [
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:would_survive",
+        "state": "minecraft:red_mushroom"
+      }
+    },
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": -3,
+      "z": 0
+    },
+    {
+      "type": "minecraft:random_chance",
+      "chance": 0.3
+    }
+  ]
+}

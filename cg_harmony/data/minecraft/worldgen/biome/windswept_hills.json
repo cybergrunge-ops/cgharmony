@@ -1,0 +1,146 @@
+{
+	"attributes": {
+		"minecraft:audio/background_music": {
+			"default": {
+				"max_delay": 24000,
+				"min_delay": 12000,
+				"sound": "minecraft:music.overworld.old_growth_taiga"
+			}
+		},
+		"minecraft:gameplay/natural_mob_spawns": {
+			"argument": {
+				"spawn_costs": {},
+				"spawns_by_category": {
+					"ambient": [
+						{
+							"type": "minecraft:bat",
+							"count": 8,
+							"weight": 44
+						}
+					],
+					"monster": [
+						{
+							"type": "minecraft:spider",
+							"count": 1,
+							"weight": 30
+						},
+						{
+							"type": "minecraft:zombie",
+							"count": 1,
+							"weight": 60
+						},
+						{
+							"type": "minecraft:skeleton",
+							"count": 2,
+							"weight": 100
+						},
+						{
+							"type": "minecraft:creeper",
+							"count": 1,
+							"weight": 100
+						},
+						{
+							"type": "minecraft:slime",
+							"count": 1,
+							"weight": 100
+						},
+						{
+							"type": "minecraft:enderman",
+							"count": 1,
+							"weight": 32
+						},
+						{
+							"weight": 85,
+							"type": "minecraft:husk",
+							"count": 1
+						},
+						{
+							"weight": 85,
+							"type": "minecraft:stray",
+							"count": 4
+						}
+					],
+					"underground_water_creature": [
+						{
+							"type": "minecraft:glow_squid",
+							"count": {
+								"type": "minecraft:uniform",
+								"max_inclusive": 6,
+								"min_inclusive": 4
+							},
+							"weight": 10
+						}
+					]
+				}
+			},
+			"modifier": "overlay"
+		},
+		"minecraft:visual/sky_color": "#98beb7",
+		"minecraft:visual/fog_color": "#474933",
+		"minecraft:visual/fog_start_distance": 7,
+		"minecraft:visual/fog_end_distance": 222,
+		"minecraft:visual/sky_fog_end_distance": 255,
+		"minecraft:visual/cloud_fog_end_distance": 111,
+		"minecraft:visual/ambient_light_color": "#141816"
+	},
+	"carvers": [
+		"minecraft:cave",
+		"minecraft:cave_extra_underground",
+		"minecraft:canyon"
+	],
+	"downfall": 0.1,
+	"effects": {
+		"water_color": "#55707a",
+		"grass_color": "#8fa470",
+		"foliage_color": "#6d7942",
+		"dry_foliage_color": "#9c9266"
+	},
+	"features": [
+		[],
+		[
+			"minecraft:lake_lava_underground",
+			"minecraft:lake_lava_surface"
+		],
+		[
+			"minecraft:amethyst_geode"
+		],
+		[
+			"minecraft:monster_room",
+			"minecraft:monster_room_deep"
+		],
+		[],
+		[],
+		[
+			"minecraft:ore_dirt",
+			"minecraft:ore_granite_upper",
+			"minecraft:ore_granite_lower",
+			"minecraft:ore_diorite_upper",
+			"minecraft:ore_andesite_lower",
+			"minecraft:ore_tuff",
+			"minecraft:ore_coal_lower",
+			"minecraft:ore_iron_middle",
+			"minecraft:ore_gold",
+			"minecraft:ore_gold_lower",
+			"minecraft:ore_redstone_lower",
+			"minecraft:ore_diamond",
+			"minecraft:ore_diamond_buried",
+			"minecraft:ore_lapis",
+			"minecraft:ore_lapis_buried",
+			"minecraft:ore_copper",
+			"minecraft:underwater_magma"
+		],
+		[],
+		[
+			"minecraft:spring_water",
+			"minecraft:spring_lava"
+		],
+		[
+			"minecraft:glow_lichen"
+		],
+		[
+			"minecraft:freeze_top_layer"
+		]
+	],
+	"has_precipitation": true,
+	"temperature": 0.7
+}

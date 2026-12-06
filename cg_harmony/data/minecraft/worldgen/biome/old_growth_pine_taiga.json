@@ -1,0 +1,272 @@
+{
+	"attributes": {
+		"minecraft:gameplay/natural_mob_spawns": {
+			"argument": {
+				"spawn_costs": {},
+				"spawns_by_category": {
+					"ambient": [
+						{
+							"type": "minecraft:bat",
+							"count": 8,
+							"weight": 44
+						}
+					],
+					"creature": [
+						{
+							"type": "minecraft:sheep",
+							"count": 1,
+							"weight": 5
+						},
+						{
+							"type": "minecraft:pig",
+							"count": 3,
+							"weight": 15
+						},
+						{
+							"type": "minecraft:chicken",
+							"count": 2,
+							"weight": 35
+						},
+						{
+							"type": "minecraft:cow",
+							"count": 2,
+							"weight": 33
+						},
+						{
+							"type": "minecraft:wolf",
+							"count": 2,
+							"weight": 55
+						},
+						{
+							"weight": 1,
+							"type": "minecraft:allay",
+							"count": 1
+						},
+						{
+							"type": "minecraft:rabbit",
+							"count": {
+								"type": "minecraft:uniform",
+								"max_inclusive": 6,
+								"min_inclusive": 3
+							},
+							"weight": 4
+						},
+						{
+							"type": "minecraft:fox",
+							"count": {
+								"type": "minecraft:uniform",
+								"max_inclusive": 2,
+								"min_inclusive": 1
+							},
+							"weight": 8
+						}
+					],
+					"monster": [
+						{
+							"type": "minecraft:spider",
+							"count": 1,
+							"weight": 200
+						},
+						{
+							"type": "minecraft:zombie",
+							"count": 1,
+							"weight": 100
+						},
+						{
+							"type": "minecraft:zombie_villager",
+							"count": 2,
+							"weight": 25
+						},
+						{
+							"type": "minecraft:skeleton",
+							"count": 2,
+							"weight": 100
+						},
+						{
+							"type": "minecraft:creeper",
+							"count": 1,
+							"weight": 100
+						},
+						{
+							"type": "minecraft:slime",
+							"count": 1,
+							"weight": 300
+						},
+						{
+							"type": "minecraft:enderman",
+							"count": 1,
+							"weight": 22
+						},
+						{
+							"type": "minecraft:witch",
+							"count": 1,
+							"weight": 32
+						},
+						{
+							"weight": 22,
+							"type": "minecraft:bogged",
+							"count": 1
+						},
+						{
+							"weight": 15,
+							"type": "minecraft:evoker",
+							"count": 1
+						},
+						{
+							"weight": 55,
+							"type": "minecraft:husk",
+							"count": 1
+						},
+						{
+							"weight": 5,
+							"type": "minecraft:skeleton_horse",
+							"count": 1
+						},
+						{
+							"weight": 25,
+							"type": "minecraft:wither_skeleton",
+							"count": 2
+						},
+						{
+							"weight": 55,
+							"type": "minecraft:stray",
+							"count": 4
+						}
+					],
+					"underground_water_creature": [
+						{
+							"type": "minecraft:glow_squid",
+							"count": {
+								"type": "minecraft:uniform",
+								"max_inclusive": 6,
+								"min_inclusive": 4
+							},
+							"weight": 10
+						}
+					]
+				}
+			},
+			"modifier": "overlay"
+		},
+		"minecraft:visual/sky_color": "#7f81a6",
+		"minecraft:visual/block_light_tint": "#9b6b23",
+		"minecraft:visual/sky_light_color": "#615a64",
+		"minecraft:visual/ambient_light_color": "#0c090d"
+	},
+	"carvers": [
+		"minecraft:cave",
+		"minecraft:cave_extra_underground",
+		"minecraft:canyon",
+		{
+			"type": "minecraft:cave",
+			"count": {
+				"type": "minecraft:very_biased_to_bottom",
+				"max_inclusive": 14,
+				"min_inclusive": 0
+			},
+			"floor_level": {
+				"type": "minecraft:uniform",
+				"max_exclusive": -0.4,
+				"min_inclusive": -1
+			},
+			"horizontal_radius_multiplier": {
+				"type": "minecraft:uniform",
+				"max_exclusive": 2.4,
+				"min_inclusive": 1
+			},
+			"probability": 0.5,
+			"room_vertical_radius_multiplier": {
+				"type": "minecraft:uniform",
+				"max_exclusive": 1.9,
+				"min_inclusive": 0.1
+			},
+			"thickness": {
+				"type": "minecraft:trapezoid",
+				"max": 3,
+				"min": 0,
+				"plateau": 1
+			},
+			"vertical_radius_multiplier": {
+				"type": "minecraft:uniform",
+				"max_exclusive": 2.3,
+				"min_inclusive": 0.8
+			},
+			"weird_thickness_bias": true,
+			"y": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": 311
+				},
+				"min_inclusive": {
+					"absolute": 111
+				}
+			}
+		}
+	],
+	"downfall": 0.3,
+	"effects": {
+		"water_color": "#416c68",
+		"foliage_color": "#42705d",
+		"grass_color_modifier": "swamp"
+	},
+	"features": [
+		[],
+		[
+			"minecraft:lake_lava_underground"
+		],
+		[
+			"minecraft:iron_hopper",
+			"minecraft:cabins",
+			"minecraft:amethyst_geode",
+			"minecraft:forest_rock"
+		],
+		[
+			"minecraft:monster_room",
+			"minecraft:monster_room_deep"
+		],
+		[],
+		[],
+		[
+			"minecraft:ore_dirt",
+			"minecraft:ore_granite_upper",
+			"minecraft:ore_granite_lower",
+			"minecraft:ore_diorite_upper",
+			"minecraft:ore_andesite_lower",
+			"minecraft:ore_tuff",
+			"minecraft:ore_coal_lower",
+			"minecraft:ore_iron_middle",
+			"minecraft:ore_gold",
+			"minecraft:ore_gold_lower",
+			"minecraft:ore_redstone",
+			"minecraft:ore_redstone_lower",
+			"minecraft:ore_diamond",
+			"minecraft:ore_diamond_buried",
+			"minecraft:ore_lapis",
+			"minecraft:ore_lapis_buried",
+			"minecraft:ore_copper",
+			"minecraft:underwater_magma"
+		],
+		[],
+		[
+			"minecraft:spring_water"
+		],
+		[
+			"minecraft:glow_lichen",
+			"minecraft:trees_border_outer",
+			"minecraft:patch_large_fern",
+			"minecraft:trees_old_growth_pine_taiga",
+			"minecraft:patch_grass_taiga",
+			"minecraft:patch_dead_bush",
+			"minecraft:brown_mushroom_normal",
+			"minecraft:patch_pumpkin",
+			"minecraft:patch_sugar_cane",
+			"minecraft:patch_firefly_bush_swamp",
+			"minecraft:patch_berry_common",
+			"minecraft:placed_small_mine_1",
+			"minecraft:placed_small_mine_2",
+			"minecraft:illagers/placed_illager_trap"
+		]
+	],
+	"has_precipitation": true,
+	"temperature": 0.7
+}

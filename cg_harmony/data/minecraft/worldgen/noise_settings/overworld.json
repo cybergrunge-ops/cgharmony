@@ -1,0 +1,358 @@
+{
+  "aquifers": {
+    "barrier": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:aquifer_barrier",
+      "xz_scale": 1,
+      "y_scale": 0.5
+    },
+    "exclusion": -22,
+    "fluid_level_floodedness": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:aquifer_fluid_level_floodedness",
+      "xz_scale": 5,
+      "y_scale": 5
+    },
+    "fluid_level_spread": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:aquifer_fluid_level_spread",
+      "xz_scale": 5,
+      "y_scale": 5
+    },
+    "lava": {
+      "type": "minecraft:abs",
+      "input": 0
+    },
+    
+    "surface_level": {
+      "type": "minecraft:cache",
+      "input": {
+        "type": "minecraft:find_top_surface",
+        "density": "minecraft:final_density",
+        "upper_bound": 320,
+        "lower_bound": -64,
+        "cell_height": 4
+      }
+      
+    }
+  },
+  "debug_functions": [
+  {
+	  
+	 "function": {
+		"type": "minecraft:clamp",
+		"input": {
+			"type": "minecraft:add",
+			"left": 0,
+			"right": {
+				"type": "minecraft:mul",
+				"left": 2,
+				"right": {
+					"type": "minecraft:noise",
+					"noise": "minecraft:erosion",
+					"xz_scale": 1,
+					"y_scale": 0
+				}
+			}
+		},
+		"min": -2,
+		"max": 2
+	}, "label": "poopy_dickshit"
+	  },
+    {
+      "function": "minecraft:overworld/vegetation",
+      "label": "Vagine"
+    },
+    {
+      "function": "minecraft:overworld/ridges",
+      "label": "rgays"
+    },
+    {
+      "function": "minecraft:overworld/preliminary_surface_level",
+      "label": "PoopShit"
+    }
+  ],
+  "default_block": "minecraft:tuff",
+  "default_fluid": "minecraft:water",
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "material_rule": {
+  "type": "minecraft:sequence",
+  "sequence": [
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "minecraft:old_growth_pine_taiga"
+      },
+      "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+          "type": "minecraft:not",
+          "invert": {
+            "type": "minecraft:vertical_gradient",
+            "random_name": "minecraft:packed_ice",
+            "true_at_and_below": {
+              "absolute": 147
+            },
+            "false_at_and_above": {
+              "absolute": 153
+            }
+          }
+        },
+        "then_run": {
+          "type": "minecraft:sequence",
+          "sequence": [
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "offset": 0,
+                "surface_type": "floor",
+                "add_surface_depth": false,
+                "secondary_depth_range": 0
+              },
+              "then_run": {
+                "type": "minecraft:sequence",
+                "sequence": [
+                  {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:not",
+                      "invert": {
+                        "type": "minecraft:vertical_gradient",
+                        "random_name": "minecraft:gravel",
+                        "true_at_and_below": {
+                          "absolute": 200
+                        },
+                        "false_at_and_above": {
+                          "absolute": 340
+                        }
+                      }
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": {
+                        "id": "minecraft:blackstone_wall"
+                      }
+                    }
+                  },
+                  {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:not",
+                      "invert": {
+                        "type": "minecraft:vertical_gradient",
+                        "random_name": "minecraft:blue_ice",
+                        "true_at_and_below": {
+                          "absolute": 200
+                        },
+                        "false_at_and_above": {
+                          "absolute": 340
+                        }
+                      }
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": {
+                        "id": "minecraft:blackstone_slab"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "anchor": {
+                  "absolute": 175
+                },
+                "surface_depth_multiplier": 0,
+                "add_stone_depth": false
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:stone_depth",
+                  "offset": 0,
+                  "surface_type": "floor",
+                  "add_surface_depth": false,
+                  "secondary_depth_range": 0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": {
+                    "id": "minecraft:mud"
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:not",
+                "invert": {
+                  "type": "minecraft:vertical_gradient",
+                  "random_name": "minecraft:gravel",
+                  "true_at_and_below": {
+                    "absolute": 150
+                  },
+                  "false_at_and_above": {
+                    "absolute": 165
+                  }
+                }
+              },
+              "then_run": {
+                "type": "minecraft:sequence",
+                "sequence": [
+                  {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "minecraft:aquifer_barrier",
+                      "min_threshold": 0,
+                      "max_threshold": 0.4,
+                      "is_3d": true
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": {
+                        "id": "minecraft:deepslate"
+                      }
+                    }
+                  },
+                  {
+                    "type": "minecraft:block",
+                    "result_state": {
+                      "id": "minecraft:basalt",
+                      "properties": {
+                        "axis": "y"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:block",
+              "result_state": {
+                "id": "minecraft:tuff"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "minecraft:old_growth_spruce_taiga"
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:noise_threshold",
+              "noise": "minecraft:aquifer_barrier",
+              "min_threshold": 0.6,
+              "max_threshold": 0.7,
+              "is_3d": false
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "offset": 0,
+                "surface_type": "floor",
+                "add_surface_depth": true,
+                "secondary_depth_range": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:tuff"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:noise_threshold",
+              "noise": "minecraft:aquifer_barrier",
+              "min_threshold": 0.4,
+              "max_threshold": 0.6,
+              "is_3d": false
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "offset": 0,
+                "surface_type": "floor",
+                "add_surface_depth": true,
+                "secondary_depth_range": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:gravel"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "minecraft:overworld"
+  ]
+},
+  "noise": {
+    "height": 384,
+    "min_y": -64
+  },
+  "noise_router": {
+    "chunk_surface_level": "minecraft:overworld/chunk_surface_level",
+    "continents": 0.6,
+    "depth": -1,
+    "erosion": {
+		"type": "minecraft:clamp",
+		"input": {
+			"type": "minecraft:add",
+			"left": 0,
+			"right": {
+				"type": "minecraft:mul",
+				"left": 2,
+				"right": {
+					"type": "minecraft:noise",
+					"noise": "minecraft:erosion",
+					"xz_scale": 1,
+					"y_scale": 0
+				}
+			}
+		},
+		"min": -2,
+		"max": 2
+	},
+    "final_density": "minecraft:final_density",
+    "ridges": "minecraft:overworld/ridges",
+    "temperature": -0.4,
+    "vegetation": {
+  "type": "minecraft:add",
+  "left": 0.5,
+  "right": {
+    "type": "minecraft:mul",
+    "left": 1.15,
+    "right": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:vegetation",
+      "xz_scale": 0.25,
+      "y_scale":  0.1
+    }
+  }
+}
+  },
+  "sea_level": 63,
+  "spawn_target": []
+}

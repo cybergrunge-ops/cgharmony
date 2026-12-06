@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:template",
+  "templates": [
+    {
+      "weight": 1,
+      "data": {
+        "id": "minecraft:small_mine_1"
+      }
+    }
+  ],
+  "processors": [
+    {
+      "processor_type": "minecraft:protected_blocks",
+      "value": [
+        "minecraft:air"
+      ]
+    },
+    {
+      "processor_type": "minecraft:block_ignore",
+      "blocks": [
+        "minecraft:structure_void"
+      ]
+    }
+  ]
+}

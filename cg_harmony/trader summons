@@ -1,0 +1,12 @@
+summon villager ~ ~ ~ {VillagerData:{type:jungle,profession:fisherman,level:99},Offers:{Recipes:[{buy:{id:birch_leaves,count:10},sell:{id:birch_sapling,count:1}},{buy:{id:spruce_leaves,count:10},sell:{id:oak_sapling,count:1}},{buy:{id:acacia_leaves,count:10},sell:{id:oak_sapling}}]},CustomName:[{"text":"Harmony Trader","color":"green","font":"minecraft:uniform","shadow_color":-14409935}],PersistenceRequired:1b,Silent:1b}
+
+
+summon villager ~ ~ ~ {VillagerData:{type:jungle,profession:cleric,level:99},Offers:{Recipes:[{buy:{id:brown_mushroom,count:8},sell:{id:emerald,count:1}},{buy:{id:cobweb,count:1},sell:{id:emerald,count:1}},{buy:{id:amethyst_cluster,count:1},sell:{id:emerald,count:1}},{buy:{id:fern,count:1},sell:{id:fermented_spider_eye,count:1}},{buy:{id:fern,count:1},buyB:{id:water_bucket,count:1},sell:{id:suspicious_stew,components:{custom_name:[{text:"Fern Soup",italic:false}],rarity:uncommon,food:{nutrition:6,saturation:6,can_always_eat:1b},consumable:{on_consume_effects:[{type:apply_effects,probability:1,effects:[{id:speed,duration:1111,amplifier:2},{id:night_vision,duration:1111,amplifier:2},{id:hunger,duration:1111,amplifier:1}]}]},attack_animation:{type:none},compostable:{layers:"compostable/always_add_one"},interact_animation:{type:none}}}}]},CustomName:[{"text":"Harmony Trader","color":"green","font":"minecraft:uniform","shadow_color":-14409935}],PersistenceRequired:1b,Silent:1b}
+
+
+summon villager ~ ~ ~ {VillagerData:{type:savanna,profession:weaponsmith,level:99},Offers:{Recipes:[{buy:{id:sulfur,count:10},buyB:{id:gravel,count:10},sell:{id:tnt,count:1}},{buy:{id:sulfur,count:10},sell:{id:emerald,count:1}},{buy:{id:sulfur_cube_bucket,count:15},sell:{id:tnt_minecart,count:15}},{buy:{id:baked_potato,count:10},sell:{id:emerald,count:1}}]},CustomName:[{"text":"Harmony Trader","color":"green","font":"minecraft:uniform","shadow_color":-14409935}],PersistenceRequired:1b,Silent:1b}
+
+
+
+
+summon villager ~ ~ ~ {VillagerData:{type:savanna,profession:nitwit,level:99},Offers:{Recipes:[{buy:{id:honey_block,count:1},sell:{id:emerald,count:1}},{buy:{id:honey_bottle,count:1},sell:{id:emerald,count:1}},{buy:{id:emerald_ore,count:1},sell:{id:emerald,count:20}}]},CustomName:[{"text":"Harmony Trader","color":"green","font":"minecraft:uniform","shadow_color":-14409935}],PersistenceRequired:1b,Silent:1b}

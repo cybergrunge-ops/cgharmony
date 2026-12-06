@@ -1,0 +1,342 @@
+{
+  "type": "minecraft:sequence",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:template",
+        "templates": [
+          {
+            "weight": 111,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_animal_pen_1",
+              "rotations": [
+                "none"
+              ]
+            }
+          }
+        ],
+        "processors": {
+          "processors": []
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": -8,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "minecraft:heightmap",
+          "heightmap": "WORLD_SURFACE"
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:template",
+        "templates": [
+          {
+            "weight": 11,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_4"
+            }
+          },
+          {
+            "weight": 11,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_3"
+            }
+          },
+          {
+            "weight": 11,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_2"
+            }
+          },
+          {
+            "weight": 11,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_1"
+            }
+          },
+          {
+            "weight": 11,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_small_house_4"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_small_house_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_small_house_2"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_small_house_3"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_small_house_5"
+            }
+          },
+          {
+            "weight": 11,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_small_house_2"
+            }
+          }
+        ],
+        "processors": [
+          {
+            "processor_type": "minecraft:rule",
+            "rules": [
+              {
+                "location_predicate": {
+                  "predicate_type": "minecraft:always_true"
+                },
+                "input_predicate": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:cobblestone"
+                },
+                "output_state": "minecraft:polished_tuff"
+              }
+            ]
+          },
+          {
+            "processor_type": "minecraft:protected_blocks",
+            "value": [
+              "minecraft:polished_tuff",
+              "minecraft:spruce_log",
+              "minecraft:spruce_door",
+              "minecraft:chest",
+              "minecraft:cobblestone"
+            ]
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": 0,
+          "z": 9
+        },
+        {
+          "type": "minecraft:heightmap",
+          "heightmap": "WORLD_SURFACE"
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:template",
+        "templates": [
+          {
+            "weight": 9,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_masons_house_1"
+            }
+          },
+          {
+            "weight": 6,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_shepherds_house_1"
+            }
+          },
+          {
+            "weight": 5,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_temple_1"
+            }
+          },
+          {
+            "weight": 4,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_fisher_cottage_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_library_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_weaponsmith_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_fletcher_house_1"
+            }
+          },
+          {
+            "weight": 9,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_3"
+            }
+          }
+        ],
+        "processors": [
+          {
+            "processor_type": "minecraft:rule",
+            "rules": [
+              {
+                "location_predicate": {
+                  "predicate_type": "minecraft:always_true"
+                },
+                "input_predicate": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:cobblestone"
+                },
+                "output_state": "minecraft:polished_tuff"
+              }
+            ]
+          },
+          {
+            "processor_type": "minecraft:protected_blocks",
+            "value": [
+              "minecraft:polished_tuff",
+              "minecraft:spruce_log",
+              "minecraft:spruce_door",
+              "minecraft:chest",
+              "minecraft:cobblestone"
+            ]
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:heightmap",
+          "heightmap": "WORLD_SURFACE"
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:template",
+        "templates": [
+          {
+            "weight": 9,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_masons_house_1"
+            }
+          },
+          {
+            "weight": 6,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_shepherds_house_1"
+            }
+          },
+          {
+            "weight": 5,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_temple_1"
+            }
+          },
+          {
+            "weight": 4,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_fisher_cottage_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_library_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_weaponsmith_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_fletcher_house_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_3"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_1"
+            }
+          },
+          {
+            "weight": 8,
+            "data": {
+              "id": "minecraft:village/taiga/houses/taiga_medium_house_2"
+            }
+          }
+        ],
+        "processors": [
+          {
+            "processor_type": "minecraft:rule",
+            "rules": [
+              {
+                "location_predicate": {
+                  "predicate_type": "minecraft:always_true"
+                },
+                "input_predicate": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:cobblestone"
+                },
+                "output_state": "minecraft:polished_tuff"
+              }
+            ]
+          },
+          {
+            "processor_type": "minecraft:protected_blocks",
+            "value": [
+              "minecraft:polished_tuff",
+              "minecraft:spruce_log",
+              "minecraft:spruce_door",
+              "minecraft:chest",
+              "minecraft:cobblestone"
+            ]
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:heightmap",
+          "heightmap": "WORLD_SURFACE"
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 10,
+          "y": 0,
+          "z": 13
+        }
+      ]
+    }
+  ]
+}

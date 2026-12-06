@@ -1,0 +1,47 @@
+{
+  "feature": {
+    "type": "minecraft:template",
+    "templates": [
+      {
+        "weight": 1,
+        "data": { "id": "minecraft:outpost2" }
+      },
+      {
+        "weight": 7,
+        "data": { "id": "minecraft:empty" }
+      }
+    ],
+    "processors": {
+      "processors": [
+        {
+          "processor_type": "minecraft:block_ignore",
+          "blocks": ["minecraft:air"]
+        }
+      ]
+    }
+  },
+  "placement": [
+    { "type": "minecraft:random_chance", "chance": 0.2 },
+    { "type": "minecraft:in_square" },
+    { "type": "minecraft:heightmap", "heightmap": "MOTION_BLOCKING_NO_LEAVES" },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          { "type": "minecraft:solid", "offset": [0, -1, 0] },
+          { "type": "minecraft:solid", "offset": [7, -1, 0] },
+          { "type": "minecraft:solid", "offset": [0, -1, 5] },
+          { "type": "minecraft:solid", "offset": [7, -1, 5] },
+          { "type": "minecraft:solid", "offset": [3, -1, 2] },
+          { "type": "minecraft:not", "predicate": { "type": "minecraft:solid", "offset": [0, 1, 0] } },
+          { "type": "minecraft:not", "predicate": { "type": "minecraft:solid", "offset": [7, 1, 0] } },
+          { "type": "minecraft:not", "predicate": { "type": "minecraft:solid", "offset": [0, 1, 5] } },
+          { "type": "minecraft:not", "predicate": { "type": "minecraft:solid", "offset": [7, 1, 5] } },
+          { "type": "minecraft:not", "predicate": { "type": "minecraft:solid", "offset": [3, 1, 2] } }
+        ]
+      }
+    },
+    { "type": "minecraft:offset", "x": 0, "y": -2, "z": 0 }
+  ]
+}

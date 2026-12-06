@@ -1,0 +1,64 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"condition": {
+				"type": "minecraft:killed_by_player"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"max": 2,
+								"min": 1
+							}
+						},
+						{
+							"type": "minecraft:enchanted_count_increase",
+							"count": {
+								"type": "minecraft:uniform",
+								"max": 3,
+								"min": 0
+							},
+							"enchantment": "minecraft:looting"
+						},
+						{
+							"type": "minecraft:set_components",
+							"components": {
+								"minecraft:consumable": {
+									"consume_seconds": 0.2,
+									"animation": "drink",
+									"sound": "minecraft:item.honey_bottle.drink",
+									"has_consume_particles": false,
+									"on_consume_effects": [
+										{
+											"type": "minecraft:apply_effects",
+											"effects": [
+												{
+													"id": "minecraft:regeneration",
+													"duration": 1111
+												},
+												{
+													"id": "minecraft:blindness",
+													"duration": 666
+												}
+											],
+											"probability": 1
+										}
+									]
+								}
+							}
+						}
+					],
+					"name": "minecraft:spider_eye"
+				}
+			],
+			"rolls": 1
+		}
+	],
+	"random_sequence": "minecraft:entities/spider"
+}

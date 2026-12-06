@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:random_block",
+    "blocks": [
+      "minecraft:allium",
+      "minecraft:azure_bluet",
+      "minecraft:wildflowers",
+      "minecraft:tall_grass",
+      "minecraft:stone_button",
+      "minecraft:allium",
+      "minecraft:allium",
+      "minecraft:wildflowers"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+	"feature": {
+		"type": "minecraft:template",
+		"templates": [
+			{
+				"weight": 1,
+				"data": {
+					"id": "minecraft:illagers/illager_trap_1",
+					"rotations": [
+						"180",
+						"clockwise_90",
+						"counterclockwise_90"
+					]
+				}
+			}
+		]
+	},
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": 2
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"min_inclusive": {
+					"absolute": 191
+				},
+				"max_inclusive": {
+					"absolute": 299
+				}
+			}
+		},
+		{
+			"type": "minecraft:random_chance",
+			"chance": 0.2
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+					"minecraft:basalt"
+				]
+			}
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:not",
+				"predicate": {
+					"type": "minecraft:any_of",
+					"predicates": [
+						{
+							"type": "minecraft:matching_blocks",
+							"offset": [
+								6,
+								0,
+								0
+							],
+							"blocks": "#minecraft:air"
+						},
+						{
+							"type": "minecraft:matching_blocks",
+							"offset": [
+								-6,
+								0,
+								0
+							],
+							"blocks": "#minecraft:air"
+						},
+						{
+							"type": "minecraft:matching_blocks",
+							"offset": [
+								0,
+								0,
+								6
+							],
+							"blocks": "#minecraft:air"
+						},
+						{
+							"type": "minecraft:matching_blocks",
+							"offset": [
+								0,
+								0,
+								-6
+							],
+							"blocks": "#minecraft:air"
+						},
+						{
+							"type": "minecraft:matching_blocks",
+							"offset": [
+								0,
+								6,
+								0
+							],
+							"blocks": "#minecraft:air"
+						},
+						{
+							"type": "minecraft:matching_blocks",
+							"offset": [
+								0,
+								-6,
+								0
+							],
+							"blocks": "#minecraft:air"
+						}
+					]
+				}
+			}
+		},
+		{
+			"type": "minecraft:offset",
+			"x": -2,
+			"y": 0,
+			"z": -2
+		}
+	]
+}
